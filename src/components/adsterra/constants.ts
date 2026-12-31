@@ -2,9 +2,8 @@ import type { AdsterraBannerConfig, AdsterraBannerSize, AdsterraNativeConfig } f
 
 /**
  * Chave geral para ativar/desativar todos os anúncios da Adsterra no site.
- * Mantido como `false` durante a revisão do Google AdSense.
  */
-export const ADSTERRA_ENABLED = false;
+export const ADSTERRA_ENABLED = true;
 
 /**
  * Configuração dos formatos de Banner do Adsterra para vidadepai.com.br
